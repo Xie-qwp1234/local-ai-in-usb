@@ -1,6 +1,6 @@
 # Qwen Java OJ USB
 
-在 Windows 10／11 x64 上，用 CPU 離線執行 Qwen3-1.7B，協助解 Java OJ 入門題。預設以 Core i5-8400 的 6 執行緒配置啟動，模型與執行檔留在專案資料夾內，可一起放到 USB。
+在 Windows 10／11 x64 上，用 CPU 離線執行 Qwen3-1.7B，模型與執行檔留在專案資料夾內，可一起放到 USB。
 
 ## 使用方式
 
